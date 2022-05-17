@@ -1,8 +1,9 @@
 |SL.NO|NAME|BRANCH|HOBBY|PHOTO|
 |-----|----|-----|-----|------|  
-|01|Rashmi Shinde|Electronics & Communication|Playing & Travelling|![WhatsApp Image 2022-05-13 at 9 13 58 PM](https://user-images.githubusercontent.com/105476653/168321898-c27fa978-0388-4dba-a1b3-f9e7a11b6bdd.jpeg)|
+|01|Rashmi Shinde|Electronics & Communication|Playing & Travelling|![WhatsApp Image 2022-05-17 at 2 37 48 PM](https://user-images.githubusercontent.com/105476653/168774686-70ce442b-27c9-46db-aa0d-13f566fc38b3.jpeg)
+
 |02|Vievk Patil|EC|Playing Football|![](https://github.com/E-divison-2022/Group-10-Repo/blob/main/WhatsApp%20Image%202022-05-17%20at%201.14.44%20PM.jpg)|
-|03|Deepa Hukkeri|electrical and electronics|Watching movies|![WhatsApp Image 2022-05-17 at 1 04 47 PM (1)](https://user-images.githubusercontent.com/105478085/168765058-9cc32ee0-a7fc-4d11-b395-13ef9d7f1d82.jpeg)
+|03|Deepa Hukkeri|electrical and electronics|Watching movies|![WhatsApp Image 2022-05-17 at 1 53 21 PM (1)](https://user-images.githubusercontent.com/105476653/168772207-95004b7f-c179-4f6c-9aef-45d0844ddf0f.jpg)
 
 
 
