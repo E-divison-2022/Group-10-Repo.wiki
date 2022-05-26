@@ -10,7 +10,7 @@ NEED STATEMENT:
 |03|Deepa Hukkeri|Electrical and Electronics|Dancing,watching dramas|![WhatsApp Image 2022-05-17 at 1 53 21 PM (1)](https://user-images.githubusercontent.com/105476653/168772207-95004b7f-c179-4f6c-9aef-45d0844ddf0f.jpg)
 |04|Peerappa Hadimani|Computer Science|Watching Movies|![](https://github.com/E-divison-2022/Group-10-Repo/blob/main/WhatsApp%20Image%202022-05-17%20at%202.29.02%20PM.jpg)|
 
-NEED STATEMENT:
+
      
 
 Welcome to the Group-10-Repo wiki!
