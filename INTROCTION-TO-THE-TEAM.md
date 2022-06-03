@@ -1,6 +1,4 @@
 MENTOR NAME:NALINI KARCHI\
-NEED STATEMENT:
-   Home Automation System=kinder-garden wants a bot to collect all the toys that are spread over the room.
          
 
 |SL.NO|NAME|BRANCH|HOBBY|PHOTO|
