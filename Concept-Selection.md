@@ -11,3 +11,8 @@
 |Total|||4|27|41|
 
 # Selected Design
+<img src="https://user-images.githubusercontent.com/105476653/172797670-ed70c432-a196-49f6-ad86-c465a53bc957.jpeg"
+height=400 width=400>\0>\
+It has robot wheels and mechanical gripper.\
+It is controlled through smartphone(Bluetooth).\
+It has empty container.
