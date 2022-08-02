@@ -35,7 +35,7 @@ T = 0.8*3.2\
 T = 3kgcm\
 Motor choosen->60rpm
 
-**Torque calculation of servo motor**
+**Torque calculation of servo motor**\
 motors used=4\
 s1\
 t1=0.2x9.81x0.15x1.5\
@@ -48,7 +48,7 @@ t3=0.066x0.04x1.5x9.81\
 t3=0.03kqcm\
 t4=0.03kgcm
 
-Adapter calculation of servo motor\
+**Adapter calculation of servo motor**\
 1 motor->5v->220mA\
 4 motors->5v->880mA\
 FOS=1.2\
