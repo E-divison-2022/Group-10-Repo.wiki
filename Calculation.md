@@ -8,26 +8,26 @@ Factor of safety(FOS)=1.2\
 
 **Torque calculation of DC motor**\
 1.Main board:\
-M1 = 1080g
+M1 = 1080g\
 2.Linkage:\
-M2=72g
+M2=72g\
 3.Gripper:\
-M3 = 57g
+M3 = 57g\
 4.Motor:\
 M4 = 2*300\
-M4 = 600g
+M4 = 600g\
 5.Wheels:\
 M5 = 0.9*128.61*2\
-M5 = 232g
+M5 = 232g\
 Weight of toy:\
-M6 = 10g
+M6 = 10g\
 M = M1+M2+M3+M4+M5\
-M = 1456g
+M = 1456g\
 
 Mass for each motor = 1456/2 = 728g
 
 F = muxMxFOS\
-F = 0.8*0.7*1.5\
+F = 0.8*0.7*1.5
 F = 0.8kg N
 
 T = f*r\
